@@ -14,3 +14,11 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+# 안녕하세요! 반도체 취업 준비생입니다.
+
+- 자격증: 위험물산업기사, 산업안전기사
+- 목표: 반도체 안전 / 공정 직무
+- 현재: 매일 반도체 공정과 안전을 학습하며 기록 중입니다.
+
+## 학습 기록
+- [반도체 학습 모음](https://github.com/네Username/semiconductor-study) ← 나중에 만들 예정
